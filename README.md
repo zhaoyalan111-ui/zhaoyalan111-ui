@@ -21,6 +21,26 @@ I care deeply about software that feels quiet, fast, and trustworthy — no dark
 
 ### Featured Work
 
+#### [LumiFetch 拾光](https://github.com/zhaoyalan111-ui/lumifetch) &nbsp;·&nbsp; `TypeScript` `Electron` `React` `FFmpeg` `yt-dlp`
+
+> 拾光 LumiFetch — 免费开源 Windows 多平台视频下载与无损音乐管理工具（B站 / 抖音 / 小红书 / YouTube）· Apple/Linear-inspired local video downloader, FFmpeg storyboard & lossless audio studio.
+
+<p align="center">
+  <a href="https://github.com/zhaoyalan111-ui/lumifetch">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zhaoyalan111-ui/lumifetch/main/docs/screenshots/music-dark.png" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zhaoyalan111-ui/lumifetch/main/docs/screenshots/music-light.png" />
+      <img alt="LumiFetch 拾光" src="https://raw.githubusercontent.com/zhaoyalan111-ui/lumifetch/main/docs/screenshots/music-dark.png" width="92%" />
+    </picture>
+  </a>
+</p>
+
+- **100% local & privacy-first** — Bundled `yt-dlp` + `FFmpeg` + `FFprobe`, zero telemetry, zero cloud uploads, optional isolated local auth (never touches external browser cookies).
+- **Creator & AI study workflow** — Original & edit-compatible (`H.264 + AAC`) modes, automatic scene-cut detection with timestamped storyboards, and one-click AI analysis package export.
+- **Lossless music studio** — Local Radix-2 FFT spectral true/fake lossless audit, 60 FPS interactive waveform drag-select, BPM & chorus detection, and strict anti-upscaling clip export.
+
+<br />
+
 #### [PureDisk](https://github.com/zhaoyalan111-ui/puredisk) &nbsp;·&nbsp; `TypeScript` `Electron` `React` `Windows`
 
 > Apple-inspired, safety-first Windows multi-drive disk cleaner, visual space analyzer, and ghost-app uninstaller.
