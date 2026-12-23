@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" fill="none">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="900" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F7F9FC" />
+      <stop offset="100%" stop-color="#F2F5FA" />
+    </linearGradient>
+    <radialGradient id="glow-blue-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(360 220)">
+      <stop offset="0%" stop-color="#0071E3" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0071E3" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-mint-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 230) rotate(-20) scale(280 160)">
+      <stop offset="0%" stop-color="#30D158" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#30D158" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid-light" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1D1D1F" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+    <clipPath id="card-clip-l">
+      <rect x="0.5" y="0.5" width="899" height="259" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .dot { animation: pulse 2.4s ease-in-out infinite; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: "SF Mono", "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#card-clip-l)">
+    <rect width="900" height="260" fill="url(#bg-light)" />
+    <rect width="900" height="260" fill="url(#grid-light)" />
+    <rect width="900" height="260" fill="url(#glow-blue-l)" />
+    <rect width="900" height="260" fill="url(#glow-mint-l)" />
+
+    <!-- Top status pill -->
+    <rect x="44" y="34" width="232" height="28" rx="14" fill="#1D1D1F" fill-opacity="0.04" stroke="#1D1D1F" stroke-opacity="0.09" />
+    <circle class="dot" cx="62" cy="48" r="4" fill="#28CD41" />
+    <text x="76" y="52" fill="#424245" font-size="11.5" font-weight="500" letter-spacing="0.4" class="mono">BUILDING · PUREDISK FOR WINDOWS</text>
+
+    <!-- Top-right subtle handle -->
+    <text x="856" y="52" text-anchor="end" fill="#86868B" font-size="12" letter-spacing="0.8" class="mono">@zhaoyalan111-ui</text>
+
+    <!-- Hero Title -->
+    <text x="44" y="122" fill="#1D1D1F" font-size="38" font-weight="700" letter-spacing="-0.8" class="sans">Crafting calm, safety-first tools.</text>
+
+    <!-- Subtitle -->
+    <text x="44" y="158" fill="#515154" font-size="16" font-weight="400" class="sans">Indie developer building native-feeling Windows desktop &amp; web software with Apple-grade restraint.</text>
+
+    <!-- Divider -->
+    <line x1="44" y1="194" x2="856" y2="194" stroke="#1D1D1F" stroke-opacity="0.08" />
+
+    <!-- Bottom metadata -->
+    <text x="44" y="226" fill="#424245" font-size="12" font-weight="500" letter-spacing="0.6" class="mono">TYPESCRIPT  ·  REACT  ·  ELECTRON  ·  WINDOWS</text>
+    <text x="856" y="226" text-anchor="end" fill="#0071E3" font-size="12" font-weight="500" letter-spacing="0.4" class="mono">ZERO ADS · ZERO TELEMETRY · ZERO BLOAT</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="259" rx="16" stroke="#D2D2D7" stroke-width="1" />
+</svg>
